@@ -1,7 +1,7 @@
 on: 
   push:
     branches:
-      - master
+      - masterss
 name: 🚀 Deploy website on push
 env:
   CI: false
